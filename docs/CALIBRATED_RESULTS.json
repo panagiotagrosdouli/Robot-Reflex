@@ -1,0 +1,106 @@
+{
+  "run": "https://github.com/panagiotagrosdouli/Robot-Reflex/actions/runs/50036595429",
+  "job": 154247702400,
+  "source": "observed completed GitHub Actions job summary; full data and provenance in workflow artifact",
+  "result": {
+    "scope": "held-out recordings; static calibration and clean median proxy, no field ground truth",
+    "source_commit": "b45da3bc7ab623fdef6e01247021daebf7983f29",
+    "train_sequence": 1,
+    "train_samples": 8840,
+    "offsets": [
+      0,
+      0.9359999999999964,
+      18.246365
+    ],
+    "rows": [
+      {
+        "sequence": 2,
+        "samples": 9082,
+        "metrics": {
+          "raw_mean": {
+            "rmse_vs_calibrated_clean_median": 10.977228234369795,
+            "fault_rmse": 17.59297595065514
+          },
+          "raw_median": {
+            "rmse_vs_calibrated_clean_median": 10.50599135058293,
+            "fault_rmse": 20.7824460034593
+          },
+          "calibrated_mean": {
+            "rmse_vs_calibrated_clean_median": 6.432998934163873,
+            "fault_rmse": 11.4196424135198
+          },
+          "calibrated_median": {
+            "rmse_vs_calibrated_clean_median": 5.075693048947237,
+            "fault_rmse": 10.15026853460624
+          }
+        }
+      },
+      {
+        "sequence": 3,
+        "samples": 9388,
+        "metrics": {
+          "raw_mean": {
+            "rmse_vs_calibrated_clean_median": 10.220265380094364,
+            "fault_rmse": 16.07094696892538
+          },
+          "raw_median": {
+            "rmse_vs_calibrated_clean_median": 8.816950263907614,
+            "fault_rmse": 17.26759907173776
+          },
+          "calibrated_mean": {
+            "rmse_vs_calibrated_clean_median": 5.506132703436507,
+            "fault_rmse": 9.815357846281126
+          },
+          "calibrated_median": {
+            "rmse_vs_calibrated_clean_median": 2.9172881635983425,
+            "fault_rmse": 5.834576327196685
+          }
+        }
+      },
+      {
+        "sequence": 4,
+        "samples": 7321,
+        "metrics": {
+          "raw_mean": {
+            "rmse_vs_calibrated_clean_median": 10.42299215229073,
+            "fault_rmse": 17.842013964623213
+          },
+          "raw_median": {
+            "rmse_vs_calibrated_clean_median": 10.506219814327013,
+            "fault_rmse": 20.765440987707493
+          },
+          "calibrated_mean": {
+            "rmse_vs_calibrated_clean_median": 6.078310080912997,
+            "fault_rmse": 11.734765195195562
+          },
+          "calibrated_median": {
+            "rmse_vs_calibrated_clean_median": 5.818851754134431,
+            "fault_rmse": 11.638498406224658
+          }
+        }
+      },
+      {
+        "sequence": 5,
+        "samples": 8224,
+        "metrics": {
+          "raw_mean": {
+            "rmse_vs_calibrated_clean_median": 9.359266693921734,
+            "fault_rmse": 15.662409718807206
+          },
+          "raw_median": {
+            "rmse_vs_calibrated_clean_median": 8.371842296284683,
+            "fault_rmse": 16.165265181631526
+          },
+          "calibrated_mean": {
+            "rmse_vs_calibrated_clean_median": 4.985145607123801,
+            "fault_rmse": 9.347217909738363
+          },
+          "calibrated_median": {
+            "rmse_vs_calibrated_clean_median": 1.1668345416773904,
+            "fault_rmse": 2.333669083354781
+          }
+        }
+      }
+    ]
+  }
+}
