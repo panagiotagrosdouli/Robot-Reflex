@@ -1,0 +1,218 @@
+{
+  "run": "https://github.com/panagiotagrosdouli/Robot-Reflex/actions/runs/50034550676",
+  "job": 154240657583,
+  "source": "observed completed GitHub Actions job output",
+  "analysis": {
+    "scope": "paired synthetic seed-level percentile bootstrap; marginal intervals without multiplicity adjustment",
+    "baseline": "gated",
+    "candidate": "consensus",
+    "draws": 4000,
+    "groups": {
+      "bias": {
+        "rmse": {
+          "n": 30,
+          "mean_difference": 0.001411570523487536,
+          "ci95": [
+            0.0007062851559273261,
+            0.002237025245120846
+          ],
+          "positive": 21,
+          "negative": 4,
+          "ties": 5,
+          "baseline_mean": 0.08136970627564995,
+          "candidate_mean": 0.08278127679913748
+        },
+        "tp": {
+          "n": 30,
+          "mean_difference": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "ties": 30,
+          "baseline_mean": 30,
+          "candidate_mean": 30
+        },
+        "fp": {
+          "n": 30,
+          "mean_difference": 2.8333333333333335,
+          "ci95": [
+            2.1333333333333333,
+            3.566666666666667
+          ],
+          "positive": 25,
+          "negative": 0,
+          "ties": 5,
+          "baseline_mean": 0,
+          "candidate_mean": 2.8333333333333335
+        }
+      },
+      "clean": {
+        "rmse": {
+          "n": 30,
+          "mean_difference": 0.001311842016587326,
+          "ci95": [
+            0.0005909453265272069,
+            0.0021734762377602704
+          ],
+          "positive": 15,
+          "negative": 4,
+          "ties": 11,
+          "baseline_mean": 0.07926020864595594,
+          "candidate_mean": 0.08057205066254326
+        },
+        "tp": {
+          "n": 30,
+          "mean_difference": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "ties": 30,
+          "baseline_mean": 0,
+          "candidate_mean": 0
+        },
+        "fp": {
+          "n": 30,
+          "mean_difference": 1.1,
+          "ci95": [
+            0.7,
+            1.5
+          ],
+          "positive": 19,
+          "negative": 0,
+          "ties": 11,
+          "baseline_mean": 0,
+          "candidate_mean": 1.1
+        }
+      },
+      "common": {
+        "rmse": {
+          "n": 30,
+          "mean_difference": 1.2308232714650686,
+          "ci95": [
+            1.079411869791103,
+            1.3610180654992658
+          ],
+          "positive": 29,
+          "negative": 1,
+          "ties": 0,
+          "baseline_mean": 0.2484348495628218,
+          "candidate_mean": 1.4792581210278906
+        },
+        "tp": {
+          "n": 30,
+          "mean_difference": -88.5,
+          "ci95": [
+            -89.66666666666667,
+            -87.06666666666666
+          ],
+          "positive": 0,
+          "negative": 30,
+          "ties": 0,
+          "baseline_mean": 88.9,
+          "candidate_mean": 0.4
+        },
+        "fp": {
+          "n": 30,
+          "mean_difference": -7.4,
+          "ci95": [
+            -16.46833333333333,
+            0.7333333333333333
+          ],
+          "positive": 13,
+          "negative": 3,
+          "ties": 14,
+          "baseline_mean": 8.1,
+          "candidate_mean": 0.7
+        }
+      },
+      "drift": {
+        "rmse": {
+          "n": 30,
+          "mean_difference": -0.00637747193530904,
+          "ci95": [
+            -0.008450994331178602,
+            -0.004373419341920481
+          ],
+          "positive": 3,
+          "negative": 27,
+          "ties": 0,
+          "baseline_mean": 0.0951193020676453,
+          "candidate_mean": 0.08874183013233626
+        },
+        "tp": {
+          "n": 30,
+          "mean_difference": 2.3,
+          "ci95": [
+            1.9333333333333333,
+            2.7
+          ],
+          "positive": 30,
+          "negative": 0,
+          "ties": 0,
+          "baseline_mean": 22.033333333333335,
+          "candidate_mean": 24.333333333333332
+        },
+        "fp": {
+          "n": 30,
+          "mean_difference": 2.533333333333333,
+          "ci95": [
+            1.8666666666666667,
+            3.2333333333333334
+          ],
+          "positive": 25,
+          "negative": 0,
+          "ties": 5,
+          "baseline_mean": 0,
+          "candidate_mean": 2.533333333333333
+        }
+      },
+      "dropout": {
+        "rmse": {
+          "n": 30,
+          "mean_difference": 0.0009670750071049399,
+          "ci95": [
+            0.00032052630010694376,
+            0.0017274268953902134
+          ],
+          "positive": 11,
+          "negative": 3,
+          "ties": 16,
+          "baseline_mean": 0.08136970627564995,
+          "candidate_mean": 0.08233678128275489
+        },
+        "tp": {
+          "n": 30,
+          "mean_difference": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "ties": 30,
+          "baseline_mean": 30,
+          "candidate_mean": 30
+        },
+        "fp": {
+          "n": 30,
+          "mean_difference": 0.7,
+          "ci95": [
+            0.36666666666666664,
+            1.0666666666666667
+          ],
+          "positive": 14,
+          "negative": 0,
+          "ties": 16,
+          "baseline_mean": 0,
+          "candidate_mean": 0.7
+        }
+      }
+    }
+  }
+}
