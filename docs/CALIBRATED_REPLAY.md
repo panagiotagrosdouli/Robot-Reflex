@@ -1,0 +1,3 @@
+# Held-out calibration replay
+
+Follow-up to the negative median-fusion result. Fit one static additive x-axis offset per sensor relative to Invensense on sequence 1 only. Test fixed offsets on sequences 2–5 from the same AaltoML campaign, with the original +30 synthetic bias. All policies are compared to a single clean calibrated median proxy; this is not independent truth and may favor calibrated policies. These are held-out sequences, not independent collection sites. No recalibration on test data. Report negative outcomes as well. Source and hashes are retained in the artifact. `python -m robot_reflex.calibrated_replay`.
