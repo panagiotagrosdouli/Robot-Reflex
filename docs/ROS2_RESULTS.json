@@ -1,0 +1,23 @@
+{
+  "scope": "Observed GitHub Actions output; DDS synthetic fixture, not physical hardware",
+  "run": "https://github.com/panagiotagrosdouli/Robot-Reflex/actions/runs/50031704439",
+  "job": 154230885096,
+  "tests_passed": 12,
+  "valid_request_passed": true,
+  "invalid_request_rejected": true,
+  "valid_result": {
+    "estimates": [
+      0.10714285714285715,
+      0.20596774193548387
+    ],
+    "rejected": [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  "benchmark_run": "https://github.com/panagiotagrosdouli/Robot-Reflex/actions/runs/50030709964"
+}
