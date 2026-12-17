@@ -1,0 +1,17 @@
+{
+  "n": "Robot-Reflex",
+  "p": "robot_reflex",
+  "title": "Robot Reflex",
+  "mode": "reflex",
+  "robots": 1,
+  "starts": [
+    [
+      0,
+      0
+    ]
+  ],
+  "color": "0.1 0.65 0.85 1",
+  "desc": "Native differential-drive robot. Wheel odometry is used as the observed scalar; synthetic redundant observations and a bias are injected into the existing consensus estimator. The estimate drives the stop condition. This is not three independent physical sensors.",
+  "package": "robot_reflex",
+  "scope": "Native differential-drive robot. Wheel odometry is used as the observed scalar; synthetic redundant observations and a bias are injected into the existing consensus estimator. The estimate drives the stop condition. This is not three independent physical sensors."
+}
