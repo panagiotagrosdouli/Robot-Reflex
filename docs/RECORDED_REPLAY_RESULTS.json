@@ -1,0 +1,154 @@
+{
+  "run": "https://github.com/panagiotagrosdouli/Robot-Reflex/actions/runs/50034550784",
+  "job": 154240658293,
+  "source": "observed completed GitHub Actions job output",
+  "interpretation": "Median did not improve fault-interval RMSE versus mean in any of the three recordings; clean median is a proxy, not independent ground truth.",
+  "result": {
+    "scope": "recorded robot magnetometer samples, synthetic +30 bias on first sensor x component; reference clean median is not ground truth",
+    "source_commit": "b45da3bc7ab623fdef6e01247021daebf7983f29",
+    "alignment_tolerance_s": 0.015,
+    "rows": [
+      {
+        "sequence": 1,
+        "reference_samples": 8875,
+        "aligned_samples": 8840,
+        "inputs": [
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/invensense/1-time.csv",
+            "sha256": "17a291e0fdd1f4ed284ca90025982deff3ed1a630a614795f2cf8f3b668ae0d2",
+            "bytes": 58110
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/invensense/1-mag.csv",
+            "sha256": "f6068d320ff4277b861a4572ce92bcf181c4e6087fea49ac68499b5974481c0a",
+            "bytes": 208446
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/nexus/1-time.csv",
+            "sha256": "f19dd9b3f9bcf2876bc52fd56e2080011c2ab25a3b07081d89d86e85af53de1c",
+            "bytes": 61096
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/nexus/1-mag.csv",
+            "sha256": "ec74b720f78fc5955d3d24649b5f7fc792c00ecce711fdd5fd5e764f4bec975e",
+            "bytes": 208698
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/trivisio/1-time.csv",
+            "sha256": "9be545c3fd130a089ab989f5c6a3f9a738877cb5833f01be74d45f09905b654d",
+            "bytes": 113191
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/trivisio/1-mag.csv",
+            "sha256": "99460736aaab8aa4e167146d74124853591b4e09954b9f1d7ae9641ce56d6bcf",
+            "bytes": 460941
+          }
+        ],
+        "metrics": {
+          "mean": {
+            "rmse_vs_clean_median": 10.757216029977887,
+            "fault_rmse_vs_clean_median": 17.951454016954894
+          },
+          "median": {
+            "rmse_vs_clean_median": 10.824739779793143,
+            "fault_rmse_vs_clean_median": 21.649479559586286
+          }
+        }
+      },
+      {
+        "sequence": 2,
+        "reference_samples": 9105,
+        "aligned_samples": 9082,
+        "inputs": [
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/invensense/2-time.csv",
+            "sha256": "566362a68d0d5bbcfe07791f24532be2c32c3723e11bd0a301e204ef0f63f219",
+            "bytes": 59746
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/invensense/2-mag.csv",
+            "sha256": "77c2c3d7b133699b6bd1cac2e10210c83c8f258cfeeb6681bd2ef1cc6f92fe7e",
+            "bytes": 213597
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/nexus/2-time.csv",
+            "sha256": "6ebcc37cd1c62ca7022215da8438c5abf1d5f08f3eb19ea1a6f9bf0b59594cb6",
+            "bytes": 62795
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/nexus/2-mag.csv",
+            "sha256": "03885ecbb5153d2708279125d9213c09696d0b8802212daf37412215cf65a8a0",
+            "bytes": 213747
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/trivisio/2-time.csv",
+            "sha256": "f81f2572fa366cda2f9a9ddb6e368e9ae54d0490bd8e150c983f9152a3f3b992",
+            "bytes": 116671
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/trivisio/2-mag.csv",
+            "sha256": "67cf901c158f98eb89740f8c3420829160ccbe28f3a5fa6c2ff5fd8bd3c3f074",
+            "bytes": 477673
+          }
+        ],
+        "metrics": {
+          "mean": {
+            "rmse_vs_clean_median": 10.073172253929247,
+            "fault_rmse_vs_clean_median": 16.58460369957625
+          },
+          "median": {
+            "rmse_vs_clean_median": 10.018065318815967,
+            "fault_rmse_vs_clean_median": 20.033924865550873
+          }
+        }
+      },
+      {
+        "sequence": 3,
+        "reference_samples": 9404,
+        "aligned_samples": 9388,
+        "inputs": [
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/invensense/3-time.csv",
+            "sha256": "061ee5a2d6a220b272e390631b739874dffbf64b4604fd777cb7a2270ad87458",
+            "bytes": 61872
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/invensense/3-mag.csv",
+            "sha256": "587450a86b5d0558bbb4e2e66fe153c03dd22b68bc45f01518d15049a0e4facb",
+            "bytes": 219947
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/nexus/3-time.csv",
+            "sha256": "4b168fe68c027c753f45a621d125d6824adfc3748f58496afb06af864fc83c3e",
+            "bytes": 64880
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/nexus/3-mag.csv",
+            "sha256": "79e716dacadb585194c50fc55558f8183e99fc3706f9954dfa44c88e63cc5f61",
+            "bytes": 219956
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/trivisio/3-time.csv",
+            "sha256": "89ef3aef17aef8a94b9f169b9ce27433bf76a6c738a28e7e1fdbb2566c07ae2b",
+            "bytes": 121036
+          },
+          {
+            "url": "https://raw.githubusercontent.com/AaltoML/magnetic-data/b45da3bc7ab623fdef6e01247021daebf7983f29/data/trivisio/3-mag.csv",
+            "sha256": "905d22ed76318b118e5041704dddd57fb8ecf6f0b3a78a777e8b2515f394ea1a",
+            "bytes": 494331
+          }
+        ],
+        "metrics": {
+          "mean": {
+            "rmse_vs_clean_median": 9.107645964794042,
+            "fault_rmse_vs_clean_median": 14.683103701501613
+          },
+          "median": {
+            "rmse_vs_clean_median": 8.103023583104585,
+            "fault_rmse_vs_clean_median": 16.20604716620917
+          }
+        }
+      }
+    ]
+  }
+}
