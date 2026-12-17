@@ -1,0 +1,29 @@
+{
+  "scope": "Single synthetic pilot run; not hardware or external validation",
+  "source": "GitHub Actions Python 3.12 job log",
+  "run_url": "https://github.com/panagiotagrosdouli/Robot-Reflex/actions/runs/50025773375",
+  "evaluated_commit": "730de02d803c5148c83528e2b9e3cda06a524932",
+  "seed": 42,
+  "steps": 100,
+  "unit_tests": {
+    "passed": 3,
+    "total": 3
+  },
+  "metrics": {
+    "ungated": {
+      "rmse": 0.991577554001891,
+      "true_positive": 0,
+      "false_positive": 0,
+      "fault_ticks": 25,
+      "rejections": 0
+    },
+    "gated": {
+      "rmse": 0.07119437856702836,
+      "true_positive": 25,
+      "false_positive": 0,
+      "fault_ticks": 25,
+      "rejections": 25
+    }
+  },
+  "interpretation": "Pilot outcome; multiple independent seeds and stronger baselines required."
+}
