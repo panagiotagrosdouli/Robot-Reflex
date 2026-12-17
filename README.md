@@ -28,3 +28,7 @@ Related research: [SHIELD-VIO](https://github.com/panagiotagrosdouli/SHIELD-VIO)
 - Report failure cases, uncertainty intervals and reproducible configuration.
 
 License: MIT.
+
+## Robustness evaluation
+
+[Phase 3 protocol](docs/PHASE3.md) · [CI results and artifacts](https://github.com/panagiotagrosdouli/Robot-Reflex/actions/workflows/phase3.yml).
