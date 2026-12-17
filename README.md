@@ -1,5 +1,30 @@
 # Robot-Reflex
 
-Sensor fault detection and adaptive state estimation.
+Innovation-gated scalar sensor fusion with fault isolation and recovery.
 
-CPU-only research prototype; synthetic experiments, not hardware validation.
+**Status:** v0.1 executable CPU-only research baseline. All experiments use synthetic data; no real robot, ROS 2 integration, scientific novelty or production readiness is claimed.
+
+## Quick start
+
+Python 3.10+; no third-party runtime dependencies.
+
+```bash
+python -m robot_reflex --seed 42 --steps 100
+python -m unittest discover -s tests -v
+```
+
+Add `--output results/run.json` to retain the JSON experiment output. See [experimental protocol](docs/EXPERIMENTS.md).
+
+## Evaluation
+
+Paired RMSE, rejected measurements and fault detection precision/recall. The simulated sensor bias is not supplied to the estimator.
+
+Related research: [SHIELD-VIO](https://github.com/panagiotagrosdouli/SHIELD-VIO). No code dependency or integration is asserted.
+
+## Roadmap
+
+- Validate on independent scenarios and multiple seeds.
+- Implement simulator and real-sensor adapters and stronger baselines.
+- Report failure cases, uncertainty intervals and reproducible configuration.
+
+License: MIT.
